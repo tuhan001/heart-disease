@@ -78,3 +78,4 @@ curl -X POST http://localhost:8000/predict -H "Content-Type: application/json" -
 
 Predictions are for educational purposes only and must not be used for medical
 decisions."# heart-disease" 
+"# heart-disease" 
